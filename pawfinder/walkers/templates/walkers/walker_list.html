@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>PawFinder - Find a Dog Walker</title></head>
+<body>
+  <h1>🐾 PawFinder</h1>
+  <h2>Available Dog Walkers</h2>
+  <ul>
+    {% for walker in walkers %}
+      <li>{{ walker.name }} - ${{ walker.rate }}/hr - {{ walker.location }}</li>
+    {% empty %}
+      <li>No walkers available yet.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pawfinder
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pawfinder
+  template:
+    metadata:
+      labels:
+        app: pawfinder
+    spec:
+      containers:
+      - name: pawfinder
+        image: pawfinder:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 8000
